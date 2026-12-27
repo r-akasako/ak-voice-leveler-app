@@ -1,0 +1,10 @@
+AK Voice Leveler (AK_音を大きくするアプリ) - Credits
+
+Made by R.Akasako. Published by AK Soft.
+
+MP3 encoding: LAME 4.1 (https://lame.sourceforge.io/), GNU LGPL. The source is supplied as lame-4.1.tar.gz.
+Built with JUCE (https://juce.com). The licences of the software parts are in LICENSES.txt.
+Loudness is measured with the frequency weighting of Recommendation ITU-R BS.1770.
+
+The letters "AK" in the logo were drawn from the Outfit typeface (Copyright 2021 The Outfit Project Authors,
+SIL Open Font License 1.1).
