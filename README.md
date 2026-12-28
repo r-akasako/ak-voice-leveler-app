@@ -9,7 +9,8 @@ WAV ファイルの音量をそろえたり、大きくしたりする、**無�
 
 | | 対応 |
 |---|---|
-| **[Windows 版](https://github.com/r-akasako/ak-voice-leveler-app/releases/latest/download/AK-Voice-Leveler-Windows.zip)**（約 10 MB） | Windows 10 / 11（64 ビット） |
+| **[Windows 版](https://github.com/r-akasako/ak-voice-leveler-app/releases/latest/download/AK-Voice-Leveler-Windows.zip)**（約 10 MB） | Windows 10 / 11（64 ビット）。通常はこちらがおすすめです |
+| **[Windows インストーラー無し版](https://github.com/r-akasako/ak-voice-leveler-app/releases/latest/download/AK-Voice-Leveler-Windows-NoInstaller.zip)**（約 7 MB） | Windows 10 / 11（64 ビット）。インストールしないで、フォルダーのまま使えます |
 | **[Mac 版](https://github.com/r-akasako/ak-voice-leveler-app/releases/latest/download/AK-Voice-Leveler-Mac.zip)**（約 14 MB） | macOS 11 以降（Intel / Apple シリコン） |
 
 Mac 版は、自動検査で動作を確かめていますが、実際の Mac で人が使った確認はまだできていません。うまく動かないときは、[Issues](https://github.com/r-akasako/ak-voice-leveler-app/issues) から教えていただけると助かります。
@@ -40,6 +41,15 @@ Mac 版は、自動検査で動作を確かめていますが、実際の Mac �
 2. **AK-Voice-Leveler-Setup.exe** を実行します
 3. 「Windows によって PC が保護されました」と出たら、**「詳細情報」→「実行」** を押します
 4. 免責事項を読み、チェックを入れて「次へ」を押します。場所は、通常はそのままで大丈夫です
+
+### Windows（インストーラー無し版）
+
+1. ダウンロードした ZIP を右クリックして「すべて展開」を選びます
+2. できたフォルダーの中の **「AK Voice Leveler」** をダブルクリックします
+3. 「Windows によって PC が保護されました」と出たら、**「詳細情報」→「実行」** を押します
+4. 初めて開いたときは、免責事項が出ます。読んでからチェックを入れて「はじめる」を押します
+
+アプリだけを別の場所に移すと動きません。フォルダーごと移してください。消すときも、フォルダーごと削除します。
 
 ### Mac
 
