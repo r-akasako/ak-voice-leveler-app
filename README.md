@@ -1,9 +1,9 @@
-# AK_音を大きくするアプリ
+# AK Voice Leveler
 
-WAV ファイルの音量をそろえたり、大きくしたりする、**無料のアプリ**（英語名：AK Voice Leveler）です。
+WAV ファイルの音量をそろえたり、大きくしたりする、**無料のアプリ**です。
 動画で使う短い声の素材を、まとめて整えるのに向いています。ドラッグ＆ドロップするだけで、選んだ大きさの音ができます。
 
-![AK_音を大きくするアプリ の画面](images/ak-voice-leveler.png)
+![AK Voice Leveler の画面](images/ak-voice-leveler.png)
 
 ## ダウンロード
 
